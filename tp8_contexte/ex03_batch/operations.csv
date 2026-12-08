@@ -1,0 +1,12 @@
+# Lot d'opérations de démonstration : operation;arguments...
+afficher;Bonjour;le monde
+majuscules;traitement par lots
+addition;3;4,5;10
+multiplication;2;3;7
+
+inverser;contexte
+division;10;4
+division;1;0
+racine;16
+addition;douze;3
+"afficher";"texte; avec point-virgule"
