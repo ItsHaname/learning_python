@@ -3,9 +3,9 @@
 | Fichier | Contenu |
 |---|---|
 | `ex01_livre.py` | Exercice 1 : `Livre` (`frozen=True, slots=True`), `to_json()`, plus les extensions : `promo()`, `charger_livre()` / `Livre.from_json()`, tri par prix ; comparaison avec `namedtuple` |
-| `test_livre.py` | 17 tests de l'exercice 1 |
+| `test_livre.py` | 16 tests de l'exercice 1 |
 | `film.py` | Exercice 2 : `Film` (`to_json`, `est_classique`, `from_json`, ordre par note) et `Favoris` (liste de films en JSON) |
-| `test_film.py` | 29 tests de l'exercice 2 (cas limites : `None`, types invalides, bornes, JSON mal formé…) |
+| `test_film.py` | 30 tests de l'exercice 2 (cas limites : `None`, types invalides, bornes, JSON mal formé…) |
 
 ## Lancer
 
